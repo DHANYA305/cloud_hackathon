@@ -66,3 +66,6 @@ Node.js, Express, HTML, CSS, JavaScript, GitHub API
 ## 🎯 Goal
 
 To help developers **identify and fix security issues early** before deployment.
+
+<img width="663" height="417" alt="image" src="https://github.com/user-attachments/assets/8cf7210c-923d-4edd-9507-c1044d0af80c" />
+
