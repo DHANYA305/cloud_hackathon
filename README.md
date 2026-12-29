@@ -66,6 +66,10 @@ Node.js, Express, HTML, CSS, JavaScript, GitHub API
 ## 🎯 Goal
 
 To help developers **identify and fix security issues early** before deployment.
+<img width="1878" height="685" alt="Screenshot 2026-04-11 122625" src="https://github.com/user-attachments/assets/ca85050c-fd3a-4d4a-8d2e-99743e7d1ca9" />
 
-<img width="663" height="417" alt="image" src="https://github.com/user-attachments/assets/8cf7210c-923d-4edd-9507-c1044d0af80c" />
+<img width="1809" height="877" alt="Screenshot 2026-04-11 135833" src="https://github.com/user-attachments/assets/469d4bd6-689a-438f-ab25-a037c4acba05" />
+<img width="1532" height="380" alt="Screenshot 2026-04-11 144036" src="https://github.com/user-attachments/assets/ee010f91-1225-4e1d-87dd-3da22713a2e2" />
+
+
 
